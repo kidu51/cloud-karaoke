@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Караоке · Пульт</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span aria-hidden="true">▥</span> Караоке <small>Пульт</small></div>
+    <div class="actions">
+      <button id="connect" type="button">Облачные настройки</button>
+      <button id="stage-open" class="primary" type="button">Экран зала ↗</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="library">
+      <h1>Библиотека</h1>
+      <div class="drop" id="drop">
+        <label class="upload" for="files">Добавить песни <span>＋</span></label>
+        <input id="files" type="file" accept=".mp3,.m4a,.wav" multiple>
+        <p>Перетащи MP3, M4A или WAV до 14 МиБ</p>
+        <label class="lang">Обработка
+          <select id="lang">
+            <option value="stems" selected>Только дорожки</option>
+            <option value="auto">Слова · авто</option><option value="ru">Слова · русский</option><option value="en">Слова · английский</option>
+          </select>
+        </label>
+      </div>
+      <p id="notice" class="notice" role="status"></p>
+      <ul id="songs" class="songs" aria-label="Песни"></ul>
+      <button id="demo" class="quiet" type="button">Открыть демо</button>
+    </aside>
+
+    <section class="workspace">
+      <section class="player">
+        <div class="bar"><h2 id="title">Караоке</h2><span>Предпросмотр</span></div>
+        <div class="preview"><canvas id="preview" width="1280" height="720"></canvas></div>
+        <div class="transport">
+          <button type="button" id="play" class="primary" disabled>▶</button>
+          <output id="elapsed">0:00</output>
+          <input id="seek" type="range" min="0" value="0" max="1" step=".05" aria-label="Перемотка" disabled>
+          <output id="duration">0:00</output>
+        </div>
+      </section>
+
+      <section class="mix">
+        <div class="bar"><h2>Микшер</h2><button id="instrumental" type="button" disabled>Без голоса</button></div>
+        <div id="faders"></div>
+        <nav id="downloads" aria-label="Скачать отдельные дорожки"></nav>
+        <div class="exports">
+          <button id="video" type="button" disabled>Скачать караоке-видео</button>
+          <button id="minus" type="button" disabled>Скачать минус WAV</button>
+          <progress id="export-progress" max="1" value="0" hidden></progress>
+          <p id="export-status" role="status"></p>
+        </div>
+      </section>
+
+      <details id="editor" class="editor" hidden>
+        <summary>Исправить слова и тайминг</summary>
+        <p>Одна запись на строку. Формат <code>начало | конец | слово</code>, время в секундах.</p>
+        <textarea id="words" rows="8" aria-label="Слова с отметками времени" spellcheck="false"></textarea>
+        <button id="save-words" type="button">Сохранить слова</button>
+      </details>
+    </section>
+  </main>
+
+  <dialog id="key-dialog">
+    <form id="key-form">
+      <h2>Облачная обработка</h2>
+      <p>Disband получает аудиофайл для разделения. Если выбрано распознавание слов, OpenRouter получает дорожку голоса. Обработка может быть платной.</p>
+      <label for="router-key">API-ключ OpenRouter (только для слов)</label>
+      <input id="router-key" type="password" maxlength="512" autocomplete="off" spellcheck="false">
+      <label for="disband-key">API-ключ Disband</label>
+      <input id="disband-key" type="password" maxlength="512" autocomplete="off" spellcheck="false">
+      <p id="key-error" role="status"></p>
+      <div class="actions">
+        <button id="key-close" type="button">Закрыть</button>
+        <button type="submit" class="primary">Сохранить на этот запуск</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

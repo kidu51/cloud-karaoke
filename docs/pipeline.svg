@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="288" viewBox="0 0 1040 288" font-family="DejaVu Sans, sans-serif">
+<title>Audio paths · local and cloud</title>
+<rect width="1040" height="288" rx="18" fill="#101b29"/>
+<text x="38" y="43" text-anchor="start" font-size="17" fill="#ffb887" font-weight="bold">KARAOKE</text>
+<text x="1000" y="43" text-anchor="end" font-size="17" fill="#c3d2e3" font-weight="normal">Audio paths · local and cloud</text>
+<path d="M38 62L1002 62" stroke="#34445a" stroke-width="1" fill="none"/>
+<text x="38" y="108" text-anchor="start" font-size="16" fill="#81ecc6" font-weight="bold">01</text>
+<text x="92" y="108" text-anchor="start" font-size="20" fill="#fff" font-weight="bold">Local demo</text>
+<path d="M306 101L361 101" stroke="#81ecc6" stroke-width="2" fill="none"/>
+<path d="M352 94L361 101" stroke="#81ecc6" stroke-width="2" fill="none"/>
+<path d="M352 108L361 101" stroke="#81ecc6" stroke-width="2" fill="none"/>
+<text x="393" y="108" text-anchor="start" font-size="19" fill="#81ecc6" font-weight="bold">Four demo channels</text>
+<text x="1002" y="108" text-anchor="end" font-size="17" fill="#cddbee" font-weight="normal">Stays on this computer</text>
+<path d="M38 135L1002 135" stroke="#27364a" stroke-width="1" fill="none"/>
+<text x="38" y="174" text-anchor="start" font-size="16" fill="#ffb887" font-weight="bold">02</text>
+<text x="92" y="174" text-anchor="start" font-size="20" fill="#fff" font-weight="bold">Separation</text>
+<path d="M306 167L361 167" stroke="#ffb887" stroke-width="2" fill="none"/>
+<path d="M352 160L361 167" stroke="#ffb887" stroke-width="2" fill="none"/>
+<path d="M352 174L361 167" stroke="#ffb887" stroke-width="2" fill="none"/>
+<text x="393" y="174" text-anchor="start" font-size="19" fill="#ffb887" font-weight="bold">Disband</text>
+<text x="1002" y="174" text-anchor="end" font-size="17" fill="#cddbee" font-weight="normal">Up to six instrument and vocal tracks</text>
+<path d="M38 201L1002 201" stroke="#27364a" stroke-width="1" fill="none"/>
+<text x="38" y="240" text-anchor="start" font-size="16" fill="#91c4ff" font-weight="bold">03</text>
+<text x="92" y="240" text-anchor="start" font-size="20" fill="#fff" font-weight="bold">Optional timing</text>
+<path d="M306 233L361 233" stroke="#91c4ff" stroke-width="2" fill="none"/>
+<path d="M352 226L361 233" stroke="#91c4ff" stroke-width="2" fill="none"/>
+<path d="M352 240L361 233" stroke="#91c4ff" stroke-width="2" fill="none"/>
+<text x="393" y="240" text-anchor="start" font-size="19" fill="#91c4ff" font-weight="bold">OpenRouter</text>
+<text x="1002" y="240" text-anchor="end" font-size="17" fill="#cddbee" font-weight="normal">Vocal track in, timed words out</text>
+</svg>

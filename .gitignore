@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.env*
+.DS_Store
+*.log
+*.part
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.webm
+**/info.json
+**/info.tmp
+data/
+CloudKaraoke/
